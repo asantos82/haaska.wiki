@@ -28,16 +28,16 @@ The flow from alexa to your local HA instance goes via the following steps.
 ## SSH server and HomeAssintant running of different hosts
 
 ```console
-+---------------------+           |      +------------------+                  +---------------------------+
-|         AWS         |           |      |   LOCAL SERVER   |                  |    ANOTHER LOCAL SERVER   |
-|                     |           |      |                  |                  |                           |
-|                     |           |      |                  |                  |                           |
-|                     | ==== SSH ==== >  |:22 SSH           |<== LOCAL NET ==> |    :8123 HOMEASSISTANT    |
-|    HAASKA LAMBDA    |           |      |                  |                  |                           |
-|                     |           |      |                  |                  |                           |
-|                     |           |      |                  |                  |                           |
-+---------------------+           |      +------------------+                  +---------------------------+
-                               FIREWALL - ONLY PORT 22 OPEN
++--------------+           |     +--------------+                  +----------------------+
+|      AWS     |           |     | LOCAL SERVER |                  | ANOTHER LOCAL SERVER |
+|              |           |     |              |                  |                      |
+|              |           |     |              |                  |                      |
+|              | ==== SSH ==== > |:22 SSH       |<== LOCAL NET ==> | :8123 HOMEASSISTANT  |
+|HAASKA LAMBDA |           |     |              |                  |                      |
+|              |           |     |              |                  |                      |
+|              |           |     |              |                  |                      |
++--------------+           |     +--------------+                  +----------------------+
+                        FIREWALL - ONLY PORT 22 OPEN
 ```
 
 In the architecture above the local ssh server and homeassistant are running on different hosts, but on the same network. The ports for ssh, and HA shown are the defaults. You can run ssh, and HA in any port you want.
