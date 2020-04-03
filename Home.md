@@ -13,12 +13,13 @@ This provides voice control for a connected home managed by Home Assistant, thro
 
 Please see these steps, in order:
 
-1. [Before You Begin](Before-You-Begin)
-2. [Downloading and Preparing for haaska](Downloading-and-Preparing-haaska)
-3. [Setting up haaska -  Amazon and Config](Setting-up-haaska)
-4. [Testing haaska](Testing-haaska)
-5. Using haaska / How haaska Works - *In progress.*
-6. Troubleshooting - *In progress. Please see "Need Help?" if there is an issue.*
+1. [Architecture](Architecture-Overview)
+2. [Before You Begin](Before-You-Begin)
+3. [Downloading and Preparing for haaska](Downloading-and-Preparing-haaska)
+4. [Setting up haaska -  Amazon and Config](Setting-up-haaska)
+5. [Testing haaska](Testing-haaska)
+6. Using haaska / How haaska Works - *In progress.*
+7. Troubleshooting - *In progress. Please see "Need Help?" if there is an issue.*
 
 ---
 

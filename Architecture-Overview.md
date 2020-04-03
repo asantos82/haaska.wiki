@@ -25,7 +25,7 @@ The flow from alexa to your local HA instance goes via the following steps.
 - Haask lambda function connects via ssh to our local server
 - After ssh is established, haask tunnels HA API REST request towards the HA service
 
-## SSH server and HomeAssintant running of different hosts
+## SSH server and HomeAssintant running on different hosts
 
 ```console
 +--------------+         |   +--------------+                  +----------------------+
@@ -48,3 +48,9 @@ The flow from alexa to your local HA instance goes via the following steps.
 - Haask lambda function connects via ssh to our local server
 - After ssh is established, haask tunnels HA API REST request towards the local server
 - The local server is able to deliver the API REST request to HA running on the other local server
+
+---
+
+## Next Step
+
+Now let's go to [Before you begin](Before-You-Begin)
