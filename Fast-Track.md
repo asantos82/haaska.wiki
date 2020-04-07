@@ -115,6 +115,8 @@ Successfully built 2d19a6b2864c
 Successfully tagged user_name/haaskabuilder:latest
 ```
 
+**NOTE:** If you are building this on an ARM processor (for example rpi) you must change the docker base image. Edit the file `Dockerfile` and change the 1st line from `FROM python:3.6-slim-stretch` to `FROM python:3.6-stretch`
+
 ### Save SSH Private Key
 
 We need to have the ssh private key created HERE, saved to the root folder of the haaska.
